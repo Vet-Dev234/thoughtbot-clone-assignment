@@ -1,0 +1,374 @@
+        
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-color: #201313;
+            height: 100vh;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #201313;
+            color: white;
+            font-family: "Jet Brains, Monaco, Consolas, Lucida Console, monospace" ;
+            padding: 5px 5px;
+        }
+
+        .logo {
+            margin-left: 20px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            font-size: 15.84px;
+            font-weight: 700;
+        }
+
+        .nav-link {
+            margin-right: 33px;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            <!-- must learn the function-->
+            transition: color 1s;
+        }
+
+        a:hover {
+            color: #FFC726;
+        }
+
+        .button {
+            background-color: #e03131;
+            color: white;
+            padding: 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            border: none;
+        }
+
+        button:hover {
+            background-color: orangered;
+        }
+
+        header {
+            max-width: 800px;
+            margin: 100px 100px 30px 200px;
+            text-align: left;
+        }
+
+        .paragraph1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            margin-top: 105px
+        }
+
+        .text1 {
+            font-family: "Cosmica (woff2), Helvetica Neue,Helvetica, Arial, sans-serif";
+            font-size: 49.5px;
+            font-weight: 700;
+        }
+
+        .paragraph2 {
+            color: white;
+            font-family: "PPMori (woff2), Helvetica Neue, Helvetica, Arial, sans-serif";
+            font-size: 27px;
+            font-weight: 400;
+            margin: 23px;
+        }
+
+        .thoughtbotlink {
+            text-decoration: underline;
+            color: #FFC726;
+            margin-left: 5px;
+        }
+
+        section {
+            max-width: 800px;
+            margin: 40px 100px 30px 200px;
+        }
+
+        .section1-b1 {
+            background-color: #FFC726;
+            color: #201313;
+            padding: 15px;
+            margin-right: 15px;
+            border-radius: 150px;
+            border: none;
+            font-family: "Jet Brains, Monaco, Consolas, Lucida Console, monospace";
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .section1-b2 {
+            background-color: #201313;
+            color: white;
+            padding: 10px;
+            margin-right: 15px;
+            border-radius: 1500px;
+            border: 1px solid white;
+            font-family: "Jet Brains, Monaco, Consolas, Lucida Console, monospace";
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .section1-b2:hover {
+            color: #FFE7A3;
+        }
+
+        .section1-b3 {
+            background-color: #201313;
+            color: white;
+            padding: 10px;
+            margin-right: 15px;
+            text-decoration: underline;
+            font-family: "Jet Brains, Monaco, Consolas, Lucida Console, monospace";
+            font-weight: 400;
+            font-size: 18px;
+        }
+
+        .section1-b3:hover {
+            color: #FFE7A3;
+        }
+
+        .section2-b1 {
+            font-size: 31.5px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 700;
+            color: white;
+            text-align: left;
+            margin-bottom: 15px;
+        }
+
+        .section2-b1:hover {
+            color: #FFC726;
+        }
+
+        .section2-b2 {
+            color: #FFE7A3; 
+            font-size: 18px; 
+            font-weight: 700; 
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: left;
+        }
+
+        .section2-b2:hover {
+            color: #FFC726
+        }
+
+        .section2-b2a {
+            font-size: 20.25px; 
+            font-weight: 400; 
+            text-align: left; 
+            color: #eae6e4; 
+            font-family: Arial, Helvetica, sans-serif;
+            margin-bottom: 15px;
+        }
+
+        .section2-b3 {
+            text-transform: uppercase;
+            color: #eae6e4;
+            font-size: 15.84px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 700;
+            text-align: left;
+        }
+
+        .section2-b3:hover {
+            color: #FFC726;
+        }
+
+        .section3-b1 {
+            background-color: #2f1c1c;
+            color: #eae6e4;
+            text-align: left;
+            font-size: 18px;
+            font-weight: 400;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 50px 0px 30px 200px;
+            padding: 70px;
+        }
+
+        .section3-b2 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 40px;
+        }
+
+        .email {
+            background-color: #2f1c1c;
+            border: none;
+            border-bottom: 1px solid white;
+            padding-right: 320px;
+            padding-top: 30px;
+        }
+
+        .Subscribe {
+            padding: 20px;
+            margin-left: 55px;
+            border-radius: 80px;
+            font-weight: 200;
+            background-color: #e03131;
+            border: none;
+        }
+
+        .section4-b1 {
+            color: #EAE6E4;
+            font-size: 18px;
+            font-weight: 400;
+            text-align: left;
+            margin-left: 50px;
+        }
+
+        .section4-b2 {
+            color: #FFE7A3;
+            font-size: 18px;
+            font-weight: 700;
+            text-align: left;
+            font-family: 'Courier New', Courier, monospace;
+            margin-left: 140px;
+        }
+
+        .section4-b2:hover {
+            color: #FFC726;
+            text-decoration: underline;
+        }
+
+        .line {
+            max-width: 800px;
+            margin: 100px 100px 30px 200px;
+            text-align: left;
+        }
+
+        .head {
+            color: #EAE6E4;
+            font-size: 31.5px;
+            font-weight: 700;
+            text-align: left;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .body1 {
+            font-size: 20.25px;
+            font-weight: 400;
+            text-align: left;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #EAE6E4;
+        }
+
+        .body2 {
+            color: #EAE6E4;
+        }
+
+        .last {
+            color: #FFE7A3;
+        }
+
+        .close {
+            font-size: 15.84px;
+            font-weight: 700;
+            text-align: left;
+        }
+
+        li {
+            list-style: none;
+            word-spacing: 2.5px;
+        }
+
+        footer {
+            padding: 40px 20px 20px 20px;
+            border: 3px solid #2f1c1c;
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 130px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            margin-top: -160px;
+            margin-bottom: 20px;
+            margin-left: 50px;
+            font-size: 40px;
+            font-weight: 400;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #EAE6E4;
+        }
+
+        .footer-columns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .footer-column {
+            min-width: 120px;
+            font-size: 18px;
+            font-weight: 200;
+        }
+
+        .footer-column a {
+            display: block;
+            margin: 0px 20px 8px 0px;
+            font-size: 18px;
+            text-decoration: underline;
+        }
+
+        .footer-column a:hover {
+            text-decoration: none;
+        }
+
+        .rrr {
+            color: #FFE7A3;
+        }
+
+        .footer-bottom {
+            font-size: 15.84px;
+            font-weight: 400;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            color: #C1BAB7;
+            margin-bottom: 100px;
+        }
+
+        .footer-bottom a {
+            text-decoration: underline;
+            margin-left: 6px;
+            color: #C1BAB7;
+        }
+
+        .footer-bottom a:hover {
+            text-decoration: none;
+        }
+
+        .footer-right1 {
+            margin-bottom: -15px;
+            margin-right: 150px;
+        }
+
+                .footer-right2 {
+            margin-bottom: -15px;
+            margin-left: 6px;
+        }
+
+        .footer-left {
+            margin-left: 40px;
+            margin-top: -6px;
+        }
